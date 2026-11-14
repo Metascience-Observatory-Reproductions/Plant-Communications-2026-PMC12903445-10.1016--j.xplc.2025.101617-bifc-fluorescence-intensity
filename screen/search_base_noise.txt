@@ -1,0 +1,8 @@
+F1_D normal 2 0 1.0 24 24
+F1_E normal 2 24 0.2 24 24
+F1_J normal 3 2 4.0 24 24
+F1_K normal 3 28 1.0 24 24
+F1_P normal 4 2 2.0 24 24
+F1_Q normal 4 28 1.0 24 24
+S10_G normal 0 0 2.0 24 24
+S10_H normal 0 24 1.0 24 24

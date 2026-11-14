@@ -1,0 +1,5 @@
+(23, 'Supplemental Figure 10!N15-44', 'normal', 1, 26, np.float64(0.408), np.float64(0.02), 30)
+(23, 'Figure 1!W15-44', 'normal', 5, 28, np.float64(1.098), np.float64(0.3), 30)
+(20, 'Figure 4!I61-80', 'uniform', 5, 20, np.float64(0.5999), np.float64(0.4001), 20)
+(19, 'Figure 4!H6-35', 'uniform', 9, 0, np.float64(0.9002), np.float64(0.3995), 30)
+(16, 'Figure 4!H61-80', 'uniform', 5, 0, np.float64(0.6005), np.float64(0.3989), 20)

@@ -1,0 +1,87 @@
+block,index,location,published,rule,generated,diff,claimed
+F1B1,0,mmc2.xlsx [Figure 1] V16,65.5841,round,65.5841374344252,-3.74e-05,1
+F1B1,1,mmc2.xlsx [Figure 1] V17,61.7236,round,61.72364924052956,-4.92e-05,1
+F1B1,2,mmc2.xlsx [Figure 1] V18,75.5319,round,75.5318559350389,4.41e-05,1
+F1B1,3,mmc2.xlsx [Figure 1] V19,62.1175,round,62.11753935198462,-3.94e-05,1
+F1B1,4,mmc2.xlsx [Figure 1] V20,63.926,round,63.92604920789091,-4.92e-05,1
+F1B1,5,mmc2.xlsx [Figure 1] V21,71.2904,round,71.29040558530782,-5.59e-06,1
+F1B1,6,mmc2.xlsx [Figure 1] V22,58.8318,round,58.83183797571879,-3.80e-05,1
+F1B1,7,mmc2.xlsx [Figure 1] V23,60.4198,round,60.419816710348556,-1.67e-05,1
+F1B1,8,mmc2.xlsx [Figure 1] V24,64.316,round,64.31601612918517,-1.61e-05,1
+F1B1,9,mmc2.xlsx [Figure 1] V25,61.7287,round,61.7286502111032,4.98e-05,1
+F1B1,10,mmc2.xlsx [Figure 1] V26,57.4142,round,57.41417693789097,2.31e-05,1
+F1B1,11,mmc2.xlsx [Figure 1] V27,62.3536,round,62.353617447062064,-1.74e-05,1
+F1B1,12,mmc2.xlsx [Figure 1] V28,61.5839,round,61.58385526499379,4.47e-05,1
+F1B1,13,mmc2.xlsx [Figure 1] V29,66.3954,round,66.39535801304747,4.20e-05,1
+F1B1,14,mmc2.xlsx [Figure 1] V30,55.0541,round,55.05405735264153,4.26e-05,1
+F1B1,15,mmc2.xlsx [Figure 1] V31,59.8771,round,59.87710481155024,-4.81e-06,1
+F1B1,16,mmc2.xlsx [Figure 1] V32,69.135,round,69.13495504743585,4.50e-05,1
+F1B1,17,mmc2.xlsx [Figure 1] V33,72.6647,round,72.66465503615656,4.50e-05,1
+F1B1,18,mmc2.xlsx [Figure 1] V34,55.8221,round,55.822102211558175,-2.21e-06,1
+F1B1,19,mmc2.xlsx [Figure 1] V35,66.6022,round,66.6022375544639,-3.76e-05,1
+F1B1,20,mmc2.xlsx [Figure 1] V36,58.475,round,58.47496057390689,3.94e-05,1
+F1B1,21,mmc2.xlsx [Figure 1] V37,59.0937,round,59.09373422641955,-3.42e-05,1
+F1B1,22,mmc2.xlsx [Figure 1] V38,59.0186,round,59.01860408372173,-4.08e-06,1
+F1B1,23,mmc2.xlsx [Figure 1] V39,61.2655,round,61.26546035418803,3.96e-05,1
+F1B1,24,mmc2.xlsx [Figure 1] V40,68.3602,round,68.36019913456681,8.65e-07,1
+F1B1,25,mmc2.xlsx [Figure 1] V41,66.9401,round,66.94010635438283,-6.35e-06,1
+F1B1,26,mmc2.xlsx [Figure 1] V42,63.6737,round,63.6737212160952,-2.12e-05,1
+F1B1,27,mmc2.xlsx [Figure 1] V43,61.5614,round,61.561445607590414,-4.56e-05,1
+F1B1,28,mmc2.xlsx [Figure 1] V44,63.3944,round,63.39444421467055,-4.42e-05,1
+F1B2,0,mmc2.xlsx [Figure 1] W16,1.0662,round,1.066220867382773,-2.09e-05,1
+F1B2,1,mmc2.xlsx [Figure 1] W17,1.3359,round,1.335915995838591,-1.60e-05,1
+F1B2,2,mmc2.xlsx [Figure 1] W18,0.9085,round,0.9085285110623355,-2.85e-05,1
+F1B2,3,mmc2.xlsx [Figure 1] W19,1.0961,round,1.0961415274542723,-4.15e-05,1
+F1B2,4,mmc2.xlsx [Figure 1] W20,1.0677,round,1.0676797164572267,2.03e-05,1
+F1B2,5,mmc2.xlsx [Figure 1] W21,1.0823,round,1.0823075547444425,-7.55e-06,1
+F1B2,6,mmc2.xlsx [Figure 1] W22,1.1728,round,1.1727652975694725,3.47e-05,1
+F1B2,7,mmc2.xlsx [Figure 1] W23,1.1573,round,1.1572980273127496,1.97e-06,1
+F1B2,8,mmc2.xlsx [Figure 1] W24,1.4985,round,1.4984545722724747,4.54e-05,1
+F1B2,9,mmc2.xlsx [Figure 1] W25,1.0719,round,1.0719373181167093,-3.73e-05,1
+F1B2,10,mmc2.xlsx [Figure 1] W26,1.5665,round,1.566459688034667,4.03e-05,1
+F1B2,11,mmc2.xlsx [Figure 1] W27,1.0062,round,1.0062440936500108,-4.41e-05,1
+F1B2,12,mmc2.xlsx [Figure 1] W28,0.9547,round,0.9546805748165363,1.94e-05,1
+F1B2,13,mmc2.xlsx [Figure 1] W29,1.1282,round,1.1282214566258557,-2.15e-05,1
+F1B2,14,mmc2.xlsx [Figure 1] W30,1.2046,round,1.2046315417048057,-3.15e-05,1
+F1B2,15,mmc2.xlsx [Figure 1] W31,1.1789,round,1.1788837219340105,1.63e-05,1
+F1B2,16,mmc2.xlsx [Figure 1] W32,1.4856,round,1.485589015016389,1.10e-05,1
+F1B2,17,mmc2.xlsx [Figure 1] W33,1.4398,round,1.4398028936475853,-2.89e-06,1
+F1B2,18,mmc2.xlsx [Figure 1] W34,1.2463,round,1.2463321194363266,-3.21e-05,1
+F1B2,19,mmc2.xlsx [Figure 1] W35,0.9971,round,0.9970991222590342,8.78e-07,1
+F1B2,20,mmc2.xlsx [Figure 1] W36,1.0678,round,1.0678156961078675,-1.57e-05,1
+F1B2,21,mmc2.xlsx [Figure 1] W37,1.522,round,1.5220194053765352,-1.94e-05,1
+F1B2,22,mmc2.xlsx [Figure 1] W38,1.1644,round,1.1643762368553,2.38e-05,1
+F1B2,23,mmc2.xlsx [Figure 1] W39,0.7048,round,0.7047680599860764,3.19e-05,1
+F1B2,24,mmc2.xlsx [Figure 1] W40,0.8911,round,0.8911304303855458,-3.04e-05,1
+F1B2,25,mmc2.xlsx [Figure 1] W41,0.9247,round,0.9247460300305776,-4.60e-05,1
+F1B2,26,mmc2.xlsx [Figure 1] W42,1.4437,round,1.4436614311127025,3.86e-05,1
+F1B2,27,mmc2.xlsx [Figure 1] W43,1.0659,round,1.0658508045527557,4.92e-05,1
+F1B2,28,mmc2.xlsx [Figure 1] W44,1.776,round,1.7760320321160812,-3.20e-05,1
+F2B1,0,mmc2.xlsx [Supplemental Figure 10] N17,0.4026,round,0.40264223840747965,-4.22e-05,1
+F2B1,1,mmc2.xlsx [Supplemental Figure 10] N18,0.4186,round,0.4186071093347637,-7.11e-06,1
+F2B1,2,mmc2.xlsx [Supplemental Figure 10] N19,0.3942,round,0.3941667849654938,3.32e-05,1
+F2B1,3,mmc2.xlsx [Supplemental Figure 10] N20,0.4001,round,0.4000649294628804,3.51e-05,1
+F2B1,4,mmc2.xlsx [Supplemental Figure 10] N21,0.3943,round,0.394256545997608,4.35e-05,1
+F2B1,5,mmc2.xlsx [Supplemental Figure 10] N22,0.3911,round,0.3910958871700256,4.11e-06,1
+F2B1,6,mmc2.xlsx [Supplemental Figure 10] N23,0.3946,round,0.3945750773832636,2.49e-05,1
+F2B1,7,mmc2.xlsx [Supplemental Figure 10] N24,0.4077,round,0.40774670802162194,-4.67e-05,1
+F2B1,8,mmc2.xlsx [Supplemental Figure 10] N25,0.3857,round,0.3856537930272944,4.62e-05,1
+F2B1,9,mmc2.xlsx [Supplemental Figure 10] N26,0.4127,round,0.4126883139563418,1.17e-05,1
+F2B1,10,mmc2.xlsx [Supplemental Figure 10] N27,0.4412,round,0.4411960435421974,3.96e-06,1
+F2B1,11,mmc2.xlsx [Supplemental Figure 10] N28,0.4228,round,0.42284088321154667,-4.09e-05,1
+F2B1,12,mmc2.xlsx [Supplemental Figure 10] N29,0.4042,round,0.40416328895276765,3.67e-05,1
+F2B1,13,mmc2.xlsx [Supplemental Figure 10] N30,0.3902,round,0.39024742071830326,-4.74e-05,1
+F2B1,14,mmc2.xlsx [Supplemental Figure 10] N31,0.3931,round,0.3930568341249832,4.32e-05,1
+F2B1,15,mmc2.xlsx [Supplemental Figure 10] N32,0.4418,round,0.4418490920205549,-4.91e-05,1
+F2B1,16,mmc2.xlsx [Supplemental Figure 10] N33,0.409,round,0.40901615509552053,-1.62e-05,1
+F2B1,17,mmc2.xlsx [Supplemental Figure 10] N34,0.3953,round,0.39526008706861293,3.99e-05,1
+F2B1,18,mmc2.xlsx [Supplemental Figure 10] N35,0.4118,round,0.4118183096933493,-1.83e-05,1
+F2B1,19,mmc2.xlsx [Supplemental Figure 10] N36,0.45,round,0.45000510272957683,-5.10e-06,1
+F2B1,20,mmc2.xlsx [Supplemental Figure 10] N37,0.4104,round,0.4104031790496326,-3.18e-06,1
+F2B1,21,mmc2.xlsx [Supplemental Figure 10] N38,0.4203,round,0.4203440621941484,-4.41e-05,1
+F2B1,22,mmc2.xlsx [Supplemental Figure 10] N39,0.414,round,0.41400340639911654,-3.41e-06,1
+F2B1,23,mmc2.xlsx [Supplemental Figure 10] N40,0.401,round,0.4009550030701296,4.50e-05,1
+F2B1,24,mmc2.xlsx [Supplemental Figure 10] N41,0.3851,round,0.38514963603955715,-4.96e-05,0
+F2B1,25,mmc2.xlsx [Supplemental Figure 10] N42,0.401,round,0.40101314555174244,-1.31e-05,1
+F2B1,26,mmc2.xlsx [Supplemental Figure 10] N43,0.4038,round,0.4038221153325044,-2.21e-05,1
+F2B1,27,mmc2.xlsx [Supplemental Figure 10] N44,0.4197,round,0.41973246382364393,-3.25e-05,1

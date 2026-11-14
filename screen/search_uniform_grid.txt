@@ -1,0 +1,6 @@
+(23, '4B_E', 'uniform', 8, 0, np.float64(1.6), np.float64(0.4), 30)
+(20, '4G_I', 'uniform', 5, 20, np.float64(0.6), np.float64(0.4), 20)
+(20, '4G_H', 'uniform', 5, 0, np.float64(0.6), np.float64(0.4), 20)
+(20, '4B_H', 'uniform', 9, 0, np.float64(0.9), np.float64(0.4), 30)
+(18, '4B_F', 'uniform', 8, 30, np.float64(1.6), np.float64(0.4), 30)
+(17, '4B_I', 'uniform', 9, 30, np.float64(0.9), np.float64(0.4), 30)
